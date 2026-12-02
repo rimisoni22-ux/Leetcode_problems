@@ -18,7 +18,6 @@ class Solution {
                 whitecount--;
             }
               minRecolors = Math.min(whitecount,minRecolors);
-
         }
        
        return minRecolors;
