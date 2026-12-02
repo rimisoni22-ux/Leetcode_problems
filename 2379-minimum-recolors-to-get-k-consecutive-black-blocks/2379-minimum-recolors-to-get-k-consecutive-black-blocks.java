@@ -1,26 +1,27 @@
 class Solution {
     public int minimumRecolors(String blocks, int k) {
         int n = blocks.length();
-     
-        int count = 0;
-        int minRecolors = Integer.MAX_VALUE;
+        int whitecount = 0;
         for (int i = 0; i < k; i++) {
             if (blocks.charAt(i) == 'W') {
-                count++;
-             //minRecolors = count;
+                whitecount++;
             }
         }
-        minRecolors=count;
+        int minRecolors = whitecount;
         for (int i = k; i < n; i++) {
+            //expands window 
             if (blocks.charAt(i) == 'W') {
-                count++;
+                whitecount++;
             }
-            if (blocks.charAt(i - k) == 'W') {
-                count--;
-                
+            //shrinks window 
+            if(blocks.charAt(i-k)=='W'){
+                whitecount--;
             }
-            minRecolors = Math.min(count, minRecolors);
+              minRecolors = Math.min(whitecount,minRecolors);
+
         }
-        return minRecolors;
+       
+       return minRecolors;
     }
+
 }
