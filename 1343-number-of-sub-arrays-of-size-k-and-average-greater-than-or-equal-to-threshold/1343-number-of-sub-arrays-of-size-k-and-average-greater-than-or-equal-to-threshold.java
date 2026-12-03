@@ -1,32 +1,43 @@
-
 class Solution {
     public int numOfSubarrays(int[] arr, int k, int threshold) {
-
-        int right = 0;
-        int left = 0;
         int n = arr.length;
-        int sum = 0;
+        int minwinsum = 0;
         int count = 0;
-
-        while (right < n) {
-
-            sum += arr[right];
-
-            if (right - left + 1 == k) {
-
-                double avg = (double) sum / k;
-
-                if (avg >= threshold) {
-                    count++;
-                }
-
-                sum -= arr[left];
-                left++;
-            }
-
-            right++;
+        // Calculate the first window sum
+        for (int i = 0; i < k; i++) {
+            minwinsum += arr[i];
         }
-
+        if (minwinsum >= threshold * k) {
+            count++;
+        }
+        // Slide the window
+        for (int i = k; i < n; i++) {
+         minwinsum -= arr[i - k];
+            minwinsum += arr[i];
+            if (minwinsum >= threshold * k) {
+                count++;
+            }
+        }
         return count;
     }
 }
+
+
+
+//         while (right < n) {
+//            minwinsum += arr[right];
+//             if (right - left + 1 == k) {
+//                 if (minwinsum >= threshold*k) {
+//                     count++;
+//                 }
+
+//                 minwinsum -= arr[left];
+//                 left++;
+//             }
+
+//             right++;
+//         }
+
+//         return count;
+//     }
+// }
