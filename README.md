@@ -51,6 +51,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0881-boats-to-save-people](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
 | [0905-sort-array-by-parity](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0905-sort-array-by-parity) |
+| [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [0922-sort-array-by-parity-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0922-sort-array-by-parity-ii) |
 | [0930-binary-subarrays-with-sum](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
@@ -151,6 +152,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0300-longest-increasing-subsequence) |
+| [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [1395-count-number-of-teams](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1395-count-number-of-teams) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Stack
@@ -201,6 +203,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | ------- |
 | [0053-maximum-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0169-majority-element) |
+| [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
 ## String Matching
 |  |
 | ------- |
@@ -366,4 +369,12 @@ Collection of my Leetcode solutions and DSA practice problems in java
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0069-sqrtx) |
+## Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
