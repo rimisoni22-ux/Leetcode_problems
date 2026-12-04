@@ -43,6 +43,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0485-max-consecutive-ones](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0605-can-place-flowers) |
+| [0611-valid-triangle-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0611-valid-triangle-number) |
 | [0643-maximum-average-subarray-i](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0713-subarray-product-less-than-k) |
@@ -95,6 +96,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0344-reverse-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
+| [0611-valid-triangle-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0922-sort-array-by-parity-ii) |
@@ -115,6 +117,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0268-missing-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0414-third-maximum-number) |
+| [0611-valid-triangle-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0922-sort-array-by-parity-ii) |
@@ -141,6 +144,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0011-container-with-most-water](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0605-can-place-flowers](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0605-can-place-flowers) |
+| [0611-valid-triangle-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Dynamic Programming
@@ -242,6 +246,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0374-guess-number-higher-or-lower) |
+| [0611-valid-triangle-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0611-valid-triangle-number) |
 | [0704-binary-search](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0875-koko-eating-bananas) |
