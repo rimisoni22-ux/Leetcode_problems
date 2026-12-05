@@ -14,8 +14,7 @@ class Solution {
             //Reverese Kadanes algo
            currSumMin = Math.min(nums[i], currSumMin+ nums[i]);
             minSum = Math.min(minSum,currSumMin); // update max
-            }
-          
+            } 
         }
          if(maxSum<0){
             return maxSum;
