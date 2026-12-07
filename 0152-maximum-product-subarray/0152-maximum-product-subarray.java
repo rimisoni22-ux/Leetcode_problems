@@ -1,4 +1,3 @@
-
 class Solution {
     public int maxProduct(int[] nums) {
         int n = nums.length;
@@ -11,12 +10,11 @@ class Solution {
           maxProduct = minProduct;
           minProduct = temp;
 }          
-maxProduct = Math.max(nums[i],nums[i]*maxProduct);       
-minProduct = Math.min(nums[i],nums[i]*minProduct);
-answer = Math.max(answer,maxProduct);
+      maxProduct = Math.max(nums[i],nums[i]*maxProduct);       
+      minProduct = Math.min(nums[i],nums[i]*minProduct);
+      answer = Math.max(answer,maxProduct);
       
         }
-
-        return answer;
+       return answer;
     }
 }
