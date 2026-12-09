@@ -71,6 +71,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1539-kth-missing-positive-number) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1929-concatenation-of-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -163,6 +164,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
 | [1395-count-number-of-teams](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1395-count-number-of-teams) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Stack
 |  |
