@@ -7,6 +7,6 @@ class Solution {
             sell = Math.max(sell,buy+price-fee);
         }  
         return sell;
-    }
+    }  
 }
   
