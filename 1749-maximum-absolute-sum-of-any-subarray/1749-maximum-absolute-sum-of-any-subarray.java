@@ -5,21 +5,17 @@ class Solution {
          int currminSum = nums[0];
         int minSum = nums[0];
          int ans = 0;
-         for(int i =1;i<nums.length;i++){
-        
+         for(int i =1;i<nums.length;i++){        
             //KADANES 
             currmaxSum = Math.max(nums[i],nums[i]+currmaxSum);
             maxSum = Math.max(currmaxSum,maxSum);
             //REVERSE KADANES 
              currminSum = Math.min(nums[i],nums[i]+currminSum);
-             minSum = Math.min(currminSum,minSum);
-            
-            
+             minSum = Math.min(currminSum,minSum);           
          }
-           ans = Math.max(maxSum,Math.abs(minSum));
+           ans = Math.max(  Math.abs(maxSum),Math.abs(minSum));
                return ans;
-    
-        
+      
     }
      
 }
