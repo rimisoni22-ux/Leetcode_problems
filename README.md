@@ -61,6 +61,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [1004-max-consecutive-ones-iii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1051-height-checker) |
 | [1052-grumpy-bookstore-owner](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1052-grumpy-bookstore-owner) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1248-count-number-of-nice-subarrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1248-count-number-of-nice-subarrays) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -163,6 +164,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0300-longest-increasing-subsequence](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0300-longest-increasing-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
+| [1186-maximum-subarray-sum-with-one-deletion](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1395-count-number-of-teams](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1395-count-number-of-teams) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2645-minimum-additions-to-make-valid-string) |
