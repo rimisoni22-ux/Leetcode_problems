@@ -14,8 +14,7 @@ class Solution {
              minSum = Math.min(currminSum,minSum);           
          }
            ans = Math.max(  Math.abs(maxSum),Math.abs(minSum));
-               return ans;
-      
+               return ans;    
     }
      
 }
