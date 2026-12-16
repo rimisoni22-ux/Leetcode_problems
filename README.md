@@ -140,6 +140,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0242-valid-anagram](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1768-merge-strings-alternately](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1768-merge-strings-alternately) |
@@ -197,6 +198,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0242-valid-anagram](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
+| [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0930-binary-subarrays-with-sum) |
@@ -336,6 +338,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
@@ -399,6 +402,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
 |  |
