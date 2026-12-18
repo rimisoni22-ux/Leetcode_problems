@@ -148,6 +148,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [1768-merge-strings-alternately](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1903-largest-odd-number-in-string) |
+| [2129-capitalize-the-title](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2129-capitalize-the-title) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Greedy
