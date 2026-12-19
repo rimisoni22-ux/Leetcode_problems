@@ -1,13 +1,13 @@
 //kadanes algoritham
 class Solution {
     public int maxSubArray(int[] nums) {
-        int cs = nums[0]; // current sum
-        int ms = nums[0]; // max sum
-        for (int i = 1; i < nums.length; i++) {
-            cs = Math.max(nums[i], cs + nums[i]); //extend or start new  subarray
-            ms = Math.max(ms, cs); // update max
+        int  currsum = nums[0];
+        int maxsum = nums[0];
+        for(int i=1;i<nums.length;i++){
+        currsum = Math.max(nums[i],nums[i]+currsum);
+        maxsum = Math.max(currsum,maxsum);
         }
-        return ms;
+        return maxsum;
     }
 } 
 
