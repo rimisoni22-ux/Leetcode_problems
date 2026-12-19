@@ -306,6 +306,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1903-largest-odd-number-in-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1903-largest-odd-number-in-string) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2520-count-the-digits-that-divide-a-number) |
+| [2769-find-the-maximum-achievable-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2769-find-the-maximum-achievable-number) |
 | [3099-harshad-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/3099-harshad-number) |
 | [3360-stone-removal-game](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/3360-stone-removal-game) |
 ## Linked List
