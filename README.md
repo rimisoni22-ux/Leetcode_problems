@@ -79,6 +79,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1991-find-the-middle-index-in-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2460-apply-operations-to-an-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2460-apply-operations-to-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3364-minimum-positive-sum-subarray](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/3364-minimum-positive-sum-subarray) |
@@ -155,6 +156,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [1903-largest-odd-number-in-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1903-largest-odd-number-in-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2129-capitalize-the-title](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2129-capitalize-the-title) |
+| [2255-count-prefixes-of-a-given-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2255-count-prefixes-of-a-given-string) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Greedy
