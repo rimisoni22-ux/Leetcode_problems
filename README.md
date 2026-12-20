@@ -107,6 +107,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0344-reverse-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
+| [0541-reverse-string-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0541-reverse-string-ii) |
 | [0611-valid-triangle-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0881-boats-to-save-people) |
 | [0905-sort-array-by-parity](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0905-sort-array-by-parity) |
@@ -150,6 +151,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0345-reverse-vowels-of-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0520-detect-capital](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0520-detect-capital) |
+| [0541-reverse-string-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0541-reverse-string-ii) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
