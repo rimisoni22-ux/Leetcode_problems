@@ -157,6 +157,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1768-merge-strings-alternately) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1903-largest-odd-number-in-string) |
@@ -199,6 +200,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0042-trapping-rain-water) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2104-sum-of-subarray-ranges) |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2645-minimum-additions-to-make-valid-string) |
 ## Monotonic Stack
@@ -438,4 +440,5 @@ Collection of my Leetcode solutions and DSA practice problems in java
 |  |
 | ------- |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
