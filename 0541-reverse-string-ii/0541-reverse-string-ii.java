@@ -1,14 +1,11 @@
 
 class Solution {
     public String reverseStr(String s, int k) {
-
         int TotalCharcount = 0;
         int n = s.length();
-
         for (int i = 0; i < s.length(); i++) {
             TotalCharcount++;
         }
-
         char[] arr = s.toCharArray();
 
         if (TotalCharcount < k) {
@@ -27,12 +24,10 @@ class Solution {
     }
 
     public void reverse(char[] arr, int left, int right) {
-
         while (left < right) {
             char temp = arr[left];
             arr[left] = arr[right];
             arr[right] = temp;
-
             left++;
             right--;
         }
