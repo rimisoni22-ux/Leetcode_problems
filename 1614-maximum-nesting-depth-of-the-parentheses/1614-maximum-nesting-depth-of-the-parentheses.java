@@ -9,16 +9,9 @@ class Solution {
                  }
                   if(s.charAt(i)==')'){
                     count--;
-
-                  }
-            
-                 
-             }
-             
-            
-             
-         return maxCount;      
-        
+                  }          
+             }             
+         return maxCount;            
     }
     
 }
