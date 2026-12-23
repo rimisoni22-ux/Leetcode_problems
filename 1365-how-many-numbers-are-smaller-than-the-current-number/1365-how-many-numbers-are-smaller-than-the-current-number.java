@@ -1,12 +1,10 @@
 class Solution {
     public int[] smallerNumbersThanCurrent(int[] nums) {
-         HashMap<Integer,Integer> freqMap = new HashMap<>();
-     
-     int n = nums.length;
-        for(int num:nums){
+         HashMap<Integer,Integer> freqMap = new HashMap<>();   
+         int n = nums.length;
+         for(int num:nums){
             freqMap.put(num,freqMap.getOrDefault(num,0)+1);
           }
-
           int [] uniqueArr = new int[freqMap.size()];
           int index =0;
           for(int key:freqMap.keySet()){
@@ -23,10 +21,7 @@ class Solution {
          for(int i =0;i<n;i++){
             result[i]= map.get(nums[i]);
          }
-
- return result;
-
-          
+ return result;        
         }
        
         
