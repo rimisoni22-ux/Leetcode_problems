@@ -1,25 +1,38 @@
+import java.util.*;
+
 class Solution {
     public boolean isAnagram(String s, String t) {
-        //  Check string lengths
+
         if (s.length() != t.length()) {
             return false;
         }
-        //  Create frequency array
-        int[] count = new int[26];
-        //  Count characters of both strings
+
+        HashMap<Character, Integer> hm = new HashMap<>();
+
+        // Count frequency of s
         for (int i = 0; i < s.length(); i++) {
-            // Increase frequency of s
-            count[s.charAt(i) - 'a']++;
-            // Decrease frequency of t
-            count[t.charAt(i) - 'a']--;
+            char ch = s.charAt(i);
+            hm.put(ch, hm.getOrDefault(ch, 0) + 1);
         }
-        // Check all frequencies
-        for (int i = 0; i < 26; i++) {
-            if (count[i] != 0) {
+
+        // Decrease frequency using t
+        for (int i = 0; i < t.length(); i++) {
+            char ch = t.charAt(i);
+
+            if (!hm.containsKey(ch)) {
+                return false;
+            }
+
+            hm.put(ch, hm.get(ch) - 1);
+        }
+
+        // Check frequency using keySet()
+        for (Character key : hm.keySet()) {
+            if (hm.get(key) != 0) {
                 return false;
             }
         }
-    
+
         return true;
     }
 }
