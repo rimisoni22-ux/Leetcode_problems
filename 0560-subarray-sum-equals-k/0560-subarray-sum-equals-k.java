@@ -1,54 +1,50 @@
-// class Solution {
-//     public int subarraySum(int[] nums, int k) {
-    //     int n =nums.length;
-    //     int count=0;
-    //      for(int i=0;i<n;i++){
-    //         int sum=0;
-    //          for(int j=i;j<n;j++){
-    //             sum+=nums[j];
 
-    //             if(sum==k){
-    //                 count++;
-    //             }
-               
-    //          }
-    //      }
-    //      return count;
-
-    //USING PREFIX SUFFIX APPROACH
-    class Solution {
+class Solution {
     public int subarraySum(int[] nums, int k) {
-        int n = nums.length;
-        int count = 0;
-
-        int[] prefix = new int[n];
-        prefix[0] = nums[0];
-
-        // Build prefix sum array
-        for (int i = 1; i < n; i++) {
-            prefix[i] = prefix[i - 1] + nums[i];
-        }
-
-        // Check every subarray
-        for (int i = 0; i < n; i++) {
-            for (int j = i; j < n; j++) {
-                int sum;
-
-                if (i == 0) {
-                    sum = prefix[j];
-                } else {
-                    sum = prefix[j] - prefix[i - 1];
+              HashMap<Integer,Integer> map = new HashMap<>(); 
+              int sum =0;
+              int count=0;
+             map.put(0,1);
+             for(int num:nums){
+                sum+=num;if(map.containsKey(sum-k)){
+                    count+=map.get(sum-k);
                 }
-
-                if (sum == k) {
-                    count++;
-                }
-            }
-        }
-
-        return count;
+                map.put(sum,map.getOrDefault(sum,0)+1);
+                
+             }
+             return count;
     }
+
+
+
+
+
 }
-        
+        // int n = nums.length;
+        // int left = 0;
+        // int right = 0;
+        // int sum = 0;
+        // int count = 0;
+
+        // while (left < n) {
+
+        //     right = left;
+        //     sum = 0;
+
+        //     while (right < n) {
+
+        //         sum += nums[right];
+
+        //         if (sum == k) {
+        //             count++;
+        //         }
+
+        //         right++;
+        //     }
+
+        //     left++;
+        // }
+
+        // return count;
 //     }
 // }
