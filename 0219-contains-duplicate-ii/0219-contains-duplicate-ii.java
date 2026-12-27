@@ -1,33 +1,26 @@
 
-import java.util.*;
-
 class Solution {
     public boolean containsNearbyDuplicate(int[] nums, int k) {
+        HashMap<Integer, Integer> map = new HashMap<>();
 
-        HashSet<Integer> set = new HashSet<>();
+        for (int i = 0; i < nums.length; i++) {
 
-        int left = 0;
-        int right = 0;
+            if (map.containsKey(nums[i])) {
+                int j = map.get(nums[i]);
 
-        while (right < nums.length) {
-
-            // Remove elements outside the allowed window
-            if (right - left > k) {
-                set.remove(nums[left]);
-                left++;
+                if (i - j <= k) {
+                    return true;
+                }
             }
 
-            // Check duplicate
-            if (set.contains(nums[right])) {
-                return true;
-            }
-
-            // Add current element
-            set.add(nums[right]);
-
-            right++;
+            map.put(nums[i], i);
         }
 
         return false;
     }
 }
+
+
+    
+
+
