@@ -45,6 +45,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0485-max-consecutive-ones) |
+| [0525-contiguous-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0575-distribute-candies) |
 | [0605-can-place-flowers](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0605-can-place-flowers) |
@@ -235,6 +236,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0268-missing-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
+| [0525-contiguous-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0575-distribute-candies) |
 | [0904-fruit-into-baskets](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0904-fruit-into-baskets) |
@@ -250,6 +252,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0209-minimum-size-subarray-sum](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0238-product-of-array-except-self) |
 | [0303-range-sum-query-immutable](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0303-range-sum-query-immutable) |
+| [0525-contiguous-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0713-subarray-product-less-than-k) |
 | [0724-find-pivot-index](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0724-find-pivot-index) |
