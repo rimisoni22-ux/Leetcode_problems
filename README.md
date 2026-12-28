@@ -6,6 +6,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0016-3sum-closest) |
@@ -220,6 +221,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0037-sudoku-solver](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0037-sudoku-solver) |
 | [0049-group-anagrams](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0049-group-anagrams) |
