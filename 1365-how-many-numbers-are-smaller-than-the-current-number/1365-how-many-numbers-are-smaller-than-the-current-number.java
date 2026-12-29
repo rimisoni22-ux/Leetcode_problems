@@ -1,24 +1,58 @@
+
+import java.util.*;
+
 class Solution {
-       public int[] smallerNumbersThanCurrent(int[] nums) {
+    public int[] smallerNumbersThanCurrent(int[] nums) {
+
         int n = nums.length;
-        TreeMap<Integer,Integer> freqMap = new TreeMap<>();
-        for(int num:nums){
-            freqMap.put(num,freqMap.getOrDefault(num,0)+1);
+
+        // Step 1: Store frequency of every number in TreeMap
+        // TreeMap automatically sorts keys in ascending order
+        TreeMap<Integer, Integer> freqMap = new TreeMap<>();
+
+        for (int num : nums) {
+
+            // If number exists, increase its frequency by 1
+            // Otherwise, start its frequency from 0 + 1
+            freqMap.put(num, freqMap.getOrDefault(num, 0) + 1);
         }
-        HashMap<Integer,Integer> map = new HashMap<>();
-        int countSofar=0;
-        for(Map.Entry<Integer,Integer> entry :freqMap.entrySet()){
-        int number = entry.getKey();
-        int frequency = entry.getValue();
-        map.put(number,countSofar);
-        countSofar+=frequency;
+
+        // Step 2: Create another HashMap
+        // Key = Number
+        // Value = Count of numbers smaller than that number
+        HashMap<Integer, Integer> map = new HashMap<>();
+
+        // Tracks total frequency of previously processed numbers
+        int countSofar = 0;
+
+        // Step 3: Traverse TreeMap in sorted order
+        for (Map.Entry<Integer, Integer> entry : freqMap.entrySet()) {
+
+            // Get the current number (key)
+            int number = entry.getKey();
+
+            // Get how many times the current number occurs (value)
+            int frequency = entry.getValue();
+
+            // Store how many elements are smaller than current number
+            map.put(number, countSofar);
+
+            // Add current number's frequency
+            // These occurrences will be smaller than the next number
+            countSofar += frequency;
         }
+
+        // Step 4: Create result array
         int[] result = new int[n];
-        for(int i=0;i<n;i++){
+
+        // Step 5: Retrieve the smaller count for each original number
+        for (int i = 0; i < n; i++) {
+
+            // Find the answer for nums[i] using HashMap
             result[i] = map.get(nums[i]);
         }
-        return result;
-      
-     }
-}
 
+        // Return the final result
+        return result;
+    }
+}
