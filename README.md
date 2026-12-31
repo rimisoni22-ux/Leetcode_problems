@@ -163,6 +163,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0242-valid-anagram](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0345-reverse-vowels-of-a-string) |
+| [0383-ransom-note](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0520-detect-capital](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0541-reverse-string-ii) |
@@ -238,6 +239,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | [0242-valid-anagram](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [0525-contiguous-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0560-subarray-sum-equals-k) |
@@ -389,6 +391,7 @@ Collection of my Leetcode solutions and DSA practice problems in java
 | ------- |
 | [0169-majority-element](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/0387-first-unique-character-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/rimisoni22-ux/Leetcode_problems/tree/master/2053-kth-distinct-string-in-an-array) |
